@@ -1,0 +1,78 @@
+body.dark {
+  --green-dark-mode: #4fa73d;
+  --green: var(--green-dark-mode);
+  --ink: #1f1f1f;
+  --ink-light: #f2f2f2;
+  --muted: #b4beb4;
+  --line: #40503f;
+  --background: #172018;
+  --theme-icon-bg: #2a3a28;
+  --theme-toggle-green: #36692c;
+  --theme-toggle-sun-color: #c9c9c9;
+  --theme-toggle-moon-color: #232458;
+  --hover-nav-link-dark: #555555;
+}
+
+body.dark .main {
+  background: transparent;
+}
+
+body.dark .nav-link {
+  color: var(--ink-light);
+}
+
+body.dark .nav-link:hover {
+  color: rgb(7, 85, 7);
+}
+
+body.dark .github path{
+  fill: var(--ink-light);
+}
+
+body.dark .role {
+  color: var(--ink-light);
+}
+
+body.dark .project-copy h3 {
+  color: var(--ink-light);
+}
+
+body.dark .education p {
+  color: var(--ink-light);
+}
+
+body.dark .contact-item span {
+  color: var(--ink-light);
+}
+
+body.dark .community-card * {
+  color: var(--ink-light);
+}
+
+body.dark .contact-form * {
+  color: var(--ink);
+}
+
+body.dark .divider {
+  background: #40503f;
+}
+
+body.dark .stack-item {
+  background: rgba(201, 201, 201, 0.12);
+}
+
+body.dark .stack-item:hover {
+  background: rgba(235, 235, 235, 0.438);
+}
+
+body.dark .brand {
+  color: var(--ink-light);
+}
+
+body.dark .nav-link.active {
+  background: transparent;
+}
+
+body.dark .theme-toggle-knob {
+  transform: translateX(36px);
+}

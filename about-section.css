@@ -1,0 +1,84 @@
+.about-section {
+  width: 100%;
+  min-height: 520px;
+  padding: 34px 24px 52px;
+  background: transparent;
+}
+
+.about-content {
+  width: min(1137px, 100%);
+  margin-inline: auto;
+  text-align: center;
+}
+
+.about-content h2 {
+  margin: 0 0 20px;
+  color: var(--green);
+  font-size: 40px;
+  line-height: 48px;
+  letter-spacing: -1.8px;
+  font-weight: 700;
+}
+
+.about-description {
+  width: min(824px, 100%);
+  margin: 0 auto;
+  color: var(--muted);
+  font-size: 18px;
+  line-height: 30px;
+  text-align: justify;
+}
+
+.about-details {
+  width: min(829px, 100%);
+  margin: 64px auto 0;
+  display: grid;
+  grid-template-columns: 285px 444px;
+  justify-content: space-between;
+  align-items: start;
+}
+
+.about-details h3 {
+  margin: 0 0 14px;
+  color: var(--green);
+  font-size: 22px;
+  line-height: 30px;
+  font-weight: 500;
+}
+
+.education p {
+  margin: 0;
+  color: var(--ink);
+  font-size: 16px;
+  line-height: 25px;
+}
+
+.stack-list {
+  min-height: 63px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 10px;
+}
+
+.stack-item {
+  width: 52px;
+  height: 48px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  background: rgba(201, 201, 201, 0.25);
+  transition: transform 0.3s ease, background-color 160ms ease;
+}
+
+.stack-item:hover {
+  transform: translateY(-4px);
+  background: rgba(112, 112, 112, 0.438);
+}
+
+.stack-item svg {
+  width: 24px;
+  height: 24px;
+  display: block;
+}

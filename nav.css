@@ -1,0 +1,112 @@
+.nav {
+  position: fixed;
+  top: 16px;
+  left: 50%;
+  z-index: 1000;
+  transform: translateX(-50%);
+  width: min(1152px, 100%);
+  margin-inline: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--green);
+  border-radius: 999px;
+  padding: 8px 24px;
+  gap: 24px;
+}
+
+.brand {
+  flex: 0 0 auto;
+  color: var(--text-color-primary);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: -0.9px;
+  white-space: nowrap;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  flex: 1 1 660px;
+  min-width: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-color-primary);
+}
+
+.nav-link {
+  min-width: 66px;
+  height: 31px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 30px;
+  transition: color 160ms ease, background-color 160ms ease;
+}
+
+.nav-link:hover {
+  color: var(--hover-nav-link);
+}
+
+.nav-link.active {
+  background: transparent;
+}
+
+.theme-toggle {
+  flex: 0 0 81px;
+  width: 81px;
+  height: 40px;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  display: block;
+  line-height: 0;
+  cursor: pointer;
+}
+
+.theme-toggle-art {
+  display: block;
+  width: 81px;
+  height: 40px;
+}
+
+.theme-toggle-background {
+  fill: var(--theme-toggle-green);
+  transition: fill 280ms ease;
+}
+
+.theme-toggle-knob {
+  fill: #e8e8e8;
+  transform-box: view-box;
+  transform-origin: 0 0;
+  transition: transform 320ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.theme-toggle-sun {
+  color: var(--theme-toggle-sun-color);
+  fill: currentColor;
+  transition: color 280ms ease;
+}
+
+.theme-toggle-moon {
+  color: var(--theme-toggle-moon-color);
+  fill: currentColor;
+  transition: color 280ms ease;
+}
+
+.theme-toggle:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .theme-toggle-background,
+  .theme-toggle-knob,
+  .theme-toggle-sun,
+  .theme-toggle-moon {
+    transition-duration: 0.01ms;
+  }
+}
+
