@@ -22,7 +22,7 @@ body.dark .nav-link {
 }
 
 body.dark .nav-link:hover {
-  color: rgb(7, 85, 7);
+  color: var(--hover-nav-link);
 }
 
 body.dark .github path{

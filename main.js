@@ -5,6 +5,33 @@ toggle.addEventListener("click", () => {
   toggle.setAttribute("aria-label", isDark ? "Switch to light mode" : "Switch to dark mode");
 });
 
+const nav = document.querySelector(".nav");
+const menuToggle = nav.querySelector(".menu-toggle");
+const navLinks = nav.querySelector(".nav-links");
+
+const setMenuOpen = (isOpen) => {
+  nav.dataset.menuOpen = String(isOpen);
+  menuToggle.setAttribute("aria-expanded", String(isOpen));
+  menuToggle.setAttribute("aria-label", isOpen ? "Close navigation menu" : "Open navigation menu");
+};
+
+menuToggle.addEventListener("click", () => {
+  setMenuOpen(menuToggle.getAttribute("aria-expanded") !== "true");
+});
+
+navLinks.addEventListener("click", (event) => {
+  if (event.target.closest("a")) {
+    setMenuOpen(false);
+  }
+});
+
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && menuToggle.getAttribute("aria-expanded") === "true") {
+    setMenuOpen(false);
+    menuToggle.focus();
+  }
+});
+
 const communityTrack = document.querySelector(".community-track");
 const communitySet = communityTrack.querySelector(".community-set");
 const duplicateSet = communitySet.cloneNode(true);
